@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YORDAMCHI AI</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ color:white;
+ background:
+ radial-gradient(ellipse at 50% 5%,#30205e 0%,transparent 45%),
+ radial-gradient(ellipse at 5% 65%,#073b65 0%,transparent 40%),
+ radial-gradient(ellipse at 95% 85%,#451052 0%,transparent 40%),
+ #050610;
+ min-height:100vh;
+}
+body:before{
+ content:"";
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ background-image:
+ linear-gradient(#ffffff08 1px,transparent 1px),
+ linear-gradient(90deg,#ffffff08 1px,transparent 1px);
+ background-size:38px 38px;
+}
+header{
+ text-align:center;
+ padding:35px 15px 25px;
+ position:relative;
+}
+.robot{
+ width:145px;height:145px;
+ margin:0 auto 20px;
+ border-radius:40px;
+ display:grid;place-items:center;
+ background:linear-gradient(145deg,#28345e,#080b1c);
+ border:1px solid #6d7fff;
+ box-shadow:0 0 35px #286aff77,inset 0 0 25px #4b43a844;
+ animation:float 4s ease-in-out infinite;
+}
+.robot svg{width:120px;height:120px}
+@keyframes float{
+ 0%,100%{transform:translateY(0)}
+ 50%{transform:translateY(-9px)}
+}
+.brand{
+ font-size:clamp(27px,8vw,43px);
+ font-weight:900;
+ letter-spacing:3px;
+ background:linear-gradient(90deg,#fff,#75dfff,#a98aff,#fff);
+ background-size:200%;
+ -webkit-background-clip:text;
+ background-clip:text;
+ color:transparent;
+ animation:shine 5s linear infinite;
+}
+@keyframes shine{to{background-position:200% center}}
+.subtitle{
+ color:#aab6db;
+ letter-spacing:2px;
+ font-size:10px;
+ margin-top:12px;
+}
+.online{
+ display:inline-block;
+ margin-top:18px;
+ padding:8px 16px;
+ border:1px solid #38d9bd66;
+ border-radius:30px;
+ color:#55f4d3;
+ font-size:11px;
+}
+main{max-width:620px;margin:auto;padding:12px 17px}
+.card{
+ background:linear-gradient(145deg,#151a32ee,#0b0e1eee);
+ border:1px solid #5966a955;
+ border-radius:22px;
+ padding:21px;
+ margin-bottom:17px;
+ box-shadow:0 10px 35px #0008;
+}
+h3{color:#a8c8ff;letter-spacing:1px}
+select,textarea{
+ width:100%;
+ padding:15px;
+ margin:9px 0;
+ border-radius:12px;
+ border:1px solid #596b9b;
+ background:#080d20;
+ color:white;
+ font-size:15px;
+ outline:none;
+}
+textarea:focus,select:focus{
+ border-color:#55cfff;
+ box-shadow:0 0 15px #258aff55;
+}
+button{
+ width:100%;
+ padding:16px;
+ border:1px solid #85a5ff;
+ border-radius:13px;
+ color:white;
+ font-size:16px;
+ font-weight:bold;
+ background:linear-gradient(100deg,#3157dd,#762bce,#087fd9);
+ box-shadow:0 0 25px #4b61ff66;
+}
+.answer{
+ white-space:pre-wrap;
+ line-height:1.6;
+ color:#c9d8ff;
+ margin-top:15px;
+}
+.services{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
+}
+.service{
+ background:#11172b;
+ border:1px solid #4b5a8c;
+ border-radius:15px;
+ padding:18px 10px;
+ text-align:center;
+ color:#d4dfff;
+}
+.service span{display:block;font-size:28px;margin-bottom:9px}
+footer{
+ text-align:center;
+ padding:25px;
+ color:#68769e;
+ font-size:11px;
+ letter-spacing:2px;
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="robot">
+ <svg viewBox="0 0 120 120" fill="none">
+  <path d="M60 9V20" stroke="#75E9FF" stroke-width="4"/>
+  <circle cx="60" cy="7" r="5" fill="#B58BFF"/>
+  <path d="M30 40Q30 25 45 25H75Q90 25 90 40V78Q90 91 77 91H43Q30 91 30 78Z"
+   fill="#202F59" stroke="#83DFFF" stroke-width="3"/>
+  <path d="M39 49Q39 40 48 40H72Q81 40 81 49V65Q81 74 72 74H48Q39 74 39 65Z"
+   fill="#080D20" stroke="#A48CFF" stroke-width="2"/>
+  <path d="M47 55H54M66 55H73"
+   stroke="#54E8FF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M51 65Q60 72 69 65"
+   stroke="#A88BFF" stroke-width="2" stroke-linecap="round"/>
+  <path d="M30 48L20 44V70L30 66M90 48L100 44V70L90 66"
+   stroke="#6EDCFF" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M44 92L39 103M76 92L81 103"
+   stroke="#9B91FF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M48 103H72"
+   stroke="#5EE6FF" stroke-width="4" stroke-linecap="round"/>
+ </svg>
+ </div>
+ <div class="brand">YORDAMCHI AI</div>
+ <div class="subtitle">INTELLIGENCE • INNOVATION • FUTURE</div>
+ <div class="online">● DEMO MODE</div>
+</header>
+
+<main>
+ <div class="card">
+  <h3>✦ SUN'IY INTELLEKT</h3>
+  <select id="lang">
+   <option value="uz">🇺🇿 O‘zbekcha</option>
+   <option value="ru">🇷🇺 Русский</option>
+   <option value="en">🇬🇧 English</option>
+  </select>
+  <select id="task">
+   <option value="chat">AI suhbat</option>
+   <option value="write">Matn yozish</option>
+   <option value="translate">Tarjima</option>
+   <option value="study">O‘qishga yordam</option>
+  </select>
+  <textarea id="question" rows="4" placeholder="Savolingizni yozing..."></textarea>
+  <button onclick="sendMessage()">✦ YUBORISH</button>
+  <div class="answer" id="answer"></div>
+ </div>
+
+ <div class="card">
+  <h3>✧ AI IMKONIYATLARI</h3>
+  <div class="services">
+   <div class="service"><span>◈</span>AI suhbat</div>
+   <div class="service"><span>✎</span>Matn yozish</div>
+   <div class="service"><span>◎</span>Tarjima</div>
+   <div class="service"><span>⌘</span>Ta'lim</div>
+  </div>
+ </div>
+</main>
+
+<footer>
+ YORDAMCHI AI © 2026
+ <br>THE FUTURE STARTS HERE
+</footer>
+
+
+<script>
+async function sendMessage(){
+ const q = document.getElementById("question").value.trim();
+ const lang = document.getElementById("lang").value;
+ const answer = document.getElementById("answer");
+
+ if(!q){
+   alert("Savolingizni yozing!");
+   return;
+ }
+
+ answer.innerText = "⏳ Xabaringiz yuborilmoqda...";
+
+ try {
+   const response = await fetch("/api/chat", {
+     method: "POST",
+     headers: {"Content-Type": "application/json"},
+     body: JSON.stringify({message:q, language:lang})
+   });
+
+   const data = await response.json();
+
+   if(!response.ok) throw new Error(data.error || "Xatolik");
+
+   answer.innerText = "✦ " + data.reply;
+ } catch(error) {
+   answer.innerText = "Ulanishda xatolik: " + error.message;
+ }
+}
+</script>
+
+
